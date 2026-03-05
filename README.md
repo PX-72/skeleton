@@ -1,6 +1,6 @@
 # MFE Skeleton
 
-Micro-frontend monorepo skeleton built with **Rspack**, **Module Federation 2.0**, **React 18**, **Tailwind v4**, **Zustand**, and **React Query**.
+Micro-frontend monorepo skeleton built with **Rspack**, **Module Federation 2.0**, **React 19**, **Tailwind v4**, **Zustand**, and **React Query**.
 
 ## Architecture
 
@@ -20,14 +20,14 @@ skeleton/
 
 ```bash
 pnpm install
-pnpm dev:shell          # Starts all 3 apps (shell + remotes) via Turbo
+pnpm dev                # Starts all 3 apps (shell + remotes) via Turbo
 ```
 
 ## Dev Modes
 
 | Command | Description |
 |---------|-------------|
-| `pnpm dev:shell` | Full federated dev — shell loads remotes via MF |
+| `pnpm dev` | Full federated dev — shell loads remotes via MF |
 | `pnpm dev:remote-one` | Standalone dev for remote-one (no MF) |
 | `pnpm dev:remote-two` | Standalone dev for remote-two (no MF) |
 
@@ -52,9 +52,9 @@ pnpm test:coverage      # Vitest with coverage
 
 ## Tech Stack
 
-- **Bundler:** Rspack (built-in SWC, Lightning CSS)
+- **Bundler:** Rspack (built-in SWC)
 - **Module Federation:** @module-federation/enhanced v2 (runtime API in host, plugin in remotes)
-- **Styling:** Tailwind CSS v4 (CSS-first config via `@theme`)
+- **Styling:** Tailwind CSS v4 (CSS-first config via `@theme`, powered by Lightning CSS under the hood via `@tailwindcss/postcss`)
 - **State:** Zustand (client) + React Query (server)
 - **Testing:** Vitest Projects (monorepo-native)
 - **Linting:** Biome v2 (replaces ESLint + Prettier)
