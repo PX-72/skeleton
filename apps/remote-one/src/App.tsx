@@ -18,10 +18,10 @@ export default function App() {
         <Button variant="secondary" size="sm" onClick={increment}>
           +
         </Button>
-        <Button variant="ghost" size="sm" onClick={reset}>
+        <Button variant="outline" size="sm" onClick={reset}>
           Reset
         </Button>
       </div>
     </section>
-  );
+);
 }

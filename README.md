@@ -48,6 +48,8 @@ pnpm format             # Biome format (auto-fix)
 pnpm typecheck          # TypeScript type checking
 pnpm test               # Vitest (all projects)
 pnpm test:coverage      # Vitest with coverage
+pnpm test:e2e           # Playwright smoke tests (starts dev servers, Chromium)
+pnpm test:e2e:ui        # Playwright interactive UI mode
 ```
 
 ## Tech Stack
@@ -56,6 +58,6 @@ pnpm test:coverage      # Vitest with coverage
 - **Module Federation:** @module-federation/enhanced v2 (runtime API in host, plugin in remotes)
 - **Styling:** Tailwind CSS v4 (CSS-first config via `@theme`, powered by Lightning CSS under the hood via `@tailwindcss/postcss`)
 - **State:** Zustand (client) + React Query (server)
-- **Testing:** Vitest Projects (monorepo-native)
+- **Testing:** Vitest Projects (unit) + Playwright (e2e)
 - **Linting:** Biome v2 (replaces ESLint + Prettier)
 - **Monorepo:** pnpm workspaces + Turborepo

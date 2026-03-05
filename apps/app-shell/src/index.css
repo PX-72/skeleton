@@ -1,2 +1,4 @@
 @import "tailwindcss";
 @import "shared-ui/global.css";
+@source "../../remote-one/src";
+@source "../../remote-two/src";
