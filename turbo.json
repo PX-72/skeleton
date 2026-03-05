@@ -1,0 +1,41 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "globalDependencies": ["rspack-common/**"],
+  "tasks": {
+    "dev": {
+      "dependsOn": ["shared-ui#build:prod"],
+      "persistent": true,
+      "cache": false
+    },
+    "dev:standalone": {
+      "dependsOn": ["shared-ui#build:prod"],
+      "persistent": true,
+      "cache": false
+    },
+    "build:local": {
+      "dependsOn": ["^build:prod"],
+      "outputs": ["dist/**"],
+      "env": ["REMOTE_ONE_URL", "REMOTE_TWO_URL"]
+    },
+    "build:qa": {
+      "dependsOn": ["^build:prod"],
+      "outputs": ["dist/**"],
+      "env": ["REMOTE_ONE_URL", "REMOTE_TWO_URL"]
+    },
+    "build:prod": {
+      "dependsOn": ["^build:prod"],
+      "outputs": ["dist/**"],
+      "env": ["REMOTE_ONE_URL", "REMOTE_TWO_URL"]
+    },
+    "lint": {
+      "cache": true
+    },
+    "typecheck": {
+      "dependsOn": ["^build:prod"],
+      "cache": true
+    },
+    "test": {
+      "cache": false
+    }
+  }
+}

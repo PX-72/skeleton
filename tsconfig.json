@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared-types" },
+    { "path": "packages/shared-ui" },
+    { "path": "apps/app-shell" },
+    { "path": "apps/remote-one" },
+    { "path": "apps/remote-two" }
+  ]
+}

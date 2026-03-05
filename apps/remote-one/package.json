@@ -1,0 +1,22 @@
+{
+  "name": "remote-one",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "rspack serve -c rspack.federated.js --env environment=local",
+    "dev:standalone": "rspack serve -c rspack.standalone.js --env environment=local",
+    "build:local": "rspack build -c rspack.federated.js --env environment=local",
+    "build:qa": "rspack build -c rspack.federated.js --env environment=qa",
+    "build:prod": "rspack build -c rspack.federated.js --env environment=prod",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@module-federation/enhanced": "^2.0.0",
+    "@tanstack/react-query": "^5.90.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "shared-types": "workspace:*",
+    "shared-ui": "workspace:*",
+    "zustand": "^5.0.0"
+  }
+}

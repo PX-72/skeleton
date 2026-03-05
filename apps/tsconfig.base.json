@@ -1,0 +1,22 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@shared-types": ["../packages/shared-types/dist", "../packages/shared-types/src"],
+      "@shared-types/*": ["../packages/shared-types/dist/*", "../packages/shared-types/src/*"],
+      "@shared-ui": ["../packages/shared-ui/dist", "../packages/shared-ui/src"],
+      "@shared-ui/components/ui/*": [
+        "../packages/shared-ui/dist/components/ui/*",
+        "../packages/shared-ui/src/components/ui/*"
+      ],
+      "@shared-ui/components/utils/*": [
+        "../packages/shared-ui/dist/components/utils/*",
+        "../packages/shared-ui/src/components/utils/*"
+      ],
+      "@shared-ui/components/context/*": [
+        "../packages/shared-ui/dist/components/context/*",
+        "../packages/shared-ui/src/components/context/*"
+      ]
+    }
+  }
+}
